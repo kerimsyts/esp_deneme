@@ -66,8 +66,8 @@ try:
                 # Tamamlanmış tüm satırları sırayla işle
                 for raw_data in lines[:-1]:
                     raw_data = raw_data.strip()
-                    if not raw_data:
-                        continue
+                    if not raw_data: continue 
+                    print(f"DEBUG: Gelen veri: {raw_data}")    
 
                     packet_count += 1
                     current_packet_time = time.time()
